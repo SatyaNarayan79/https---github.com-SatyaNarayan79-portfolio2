@@ -1,4 +1,5 @@
 
+// createting my portfolio guided by youtube 
 import React, { useEffect, useState } from 'react'
 import AOS from 'aos'
 import 'aos/dist/aos.css'
@@ -20,7 +21,7 @@ const App =() =>{
     AOS.refresh()
   },[darkMode])
   const toggleDarkMode = () => (
-    const newMode = !darkMode;
+    const newMode = !darkMode;    
     setDarkMode(newMode);
     document.documentElement.classList.toggle('dark');
 
